@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.4/theme.json",
+  "version": 2,
+  "title": "Evergreen",
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "mist", "name": "Mist", "color": "#f3f6f3" },
+        { "slug": "mist-2", "name": "Cloud", "color": "#e5ece6" },
+        { "slug": "white", "name": "White", "color": "#ffffff" },
+        { "slug": "navy", "name": "Harbour navy", "color": "#163a2e" },
+        { "slug": "navy-2", "name": "Deep water", "color": "#22503f" },
+        { "slug": "gold", "name": "Gold", "color": "#d49a52" },
+        { "slug": "gold-dark", "name": "Brass", "color": "#a8722f" },
+        { "slug": "ink", "name": "Ink", "color": "#152019" },
+        { "slug": "slate", "name": "Slate", "color": "#5a6a60" },
+        { "slug": "line", "name": "Line", "color": "#d9e2da" }
+      ]
+    }
+  }
+}
