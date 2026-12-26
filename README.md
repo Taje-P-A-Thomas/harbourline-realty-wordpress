@@ -1,5 +1,7 @@
 # Harbourline Realty
 
+![CI](https://github.com/Taje-P-A-Thomas/harbourline-realty-wordpress/actions/workflows/ci.yml/badge.svg)
+
 WordPress theme code for the Harbourline Realty site.
 
 ## Contents
