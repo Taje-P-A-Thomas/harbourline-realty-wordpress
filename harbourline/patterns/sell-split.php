@@ -8,7 +8,19 @@
 <!-- wp:group {"align":"full","className":"section","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull section"><!-- wp:columns {"verticalAlignment":"center","align":"wide","className":"story"} -->
 <div class="wp-block-columns are-vertically-aligned-center alignwide story"><!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><?php echo cw_image_block( 'about', 'The Harbourline Realty office on Trafalgar Road', array( 'class' => 'rounded reveal', 'size' => 'large', 'align' => '' ) ); ?></div>
+<div class="wp-block-column is-vertically-aligned-center">
+<?php
+echo cw_image_block(
+	'about',
+	'The Harbourline Realty office on Trafalgar Road',
+	array(
+		'class' => 'rounded reveal',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","className":"story__copy"} -->
