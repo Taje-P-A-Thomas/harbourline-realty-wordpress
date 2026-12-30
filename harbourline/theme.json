@@ -15,7 +15,7 @@
         { "slug": "navy", "name": "Harbour navy", "color": "#0f2a3f" },
         { "slug": "navy-2", "name": "Deep water", "color": "#173b57" },
         { "slug": "gold", "name": "Gold", "color": "#c9a45c" },
-        { "slug": "gold-dark", "name": "Brass", "color": "#9c7a35" },
+        { "slug": "gold-dark", "name": "Brass", "color": "#7f6128" },
         { "slug": "ink", "name": "Ink", "color": "#14212b" },
         { "slug": "slate", "name": "Slate", "color": "#5b6b78" },
         { "slug": "line", "name": "Line", "color": "#dde4ea" }

@@ -13,11 +13,13 @@
 	--c-navy: var(--wp--preset--color--navy, #0f2a3f);
 	--c-navy-2: var(--wp--preset--color--navy-2, #173b57);
 	--c-gold: var(--wp--preset--color--gold, #c9a45c);
-	--c-gold-dark: var(--wp--preset--color--gold-dark, #9c7a35);
+	--c-gold-dark: var(--wp--preset--color--gold-dark, #7f6128);
 	--c-mist: var(--wp--preset--color--mist, #f4f6f8);
 	--c-mist-2: var(--wp--preset--color--mist-2, #e8eef3);
 	--c-green: #2f7d5b;
-	--c-red: #b4472f;
+	/* Saved homes are a good thing, so they use brass, not red. Red stays for errors. */
+	--c-saved: var(--c-gold-dark);
+	--c-off-market: #5b6b78;
 	--sticky-top: 76px;
 }
 body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
@@ -96,7 +98,7 @@ h1 em, h2 em { font-style: normal; color: var(--c-gold); }
 .harb-saved-link { position: relative; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--cw-line); color: var(--c-navy); background: #fff; transition: border-color .2s; }
 .harb-saved-link:hover { border-color: var(--c-navy); }
 .harb-saved-link.is-bump { animation: harb-bump .5s; }
-.harb-saved-link__n { position: absolute; top: -4px; right: -4px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: var(--c-red); color: #fff; font-size: .72rem; font-weight: 700; display: grid; place-items: center; }
+.harb-saved-link__n { position: absolute; top: -4px; right: -4px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: var(--c-saved); color: #fff; font-size: .72rem; font-weight: 700; display: grid; place-items: center; }
 .harb-saved-link__n[hidden] { display: none; }
 @keyframes harb-bump { 30% { transform: scale(1.15); } 60% { transform: scale(.95); } }
 @media (max-width: 900px) { .header-cta { display: none !important; } }
@@ -167,13 +169,13 @@ h1 em, h2 em { font-style: normal; color: var(--c-gold); }
 .harb-tag--new { background: var(--c-gold); color: var(--c-navy); }
 .harb-tag--reduced { background: var(--c-green); color: #fff; }
 .harb-tag--offer { background: #f3e3c2; color: #6b4e12; }
-.harb-tag--sold, .harb-tag--let { background: var(--c-red); color: #fff; }
+.harb-tag--sold, .harb-tag--let { background: var(--c-off-market); color: #fff; }
 .harb-tag--plain { background: var(--c-mist); color: var(--cw-muted); }
 .harb-card__count { position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 5px; padding: .25em .6em; border-radius: 6px; font-size: .78rem; font-weight: 600; color: #fff; background: rgba(10,28,43,.6); backdrop-filter: blur(4px); }
 .harb-save { position: absolute; right: 12px; top: 12px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(255,255,255,.94); color: var(--c-navy); cursor: pointer; box-shadow: 0 4px 14px -6px rgba(0,0,0,.4); transition: transform .2s, color .2s; }
 .harb-save:hover { transform: scale(1.08); }
 .harb-save .cw-icon { transition: fill .2s; fill: transparent; }
-.harb-save.is-on { color: var(--c-red); }
+.harb-save.is-on { color: var(--c-saved); }
 .harb-save.is-on .cw-icon { fill: currentColor; }
 .harb-save.is-pop .cw-icon { animation: harb-pop .45s; }
 @keyframes harb-pop { 35% { transform: scale(1.35); } 70% { transform: scale(.9); } }
@@ -363,7 +365,7 @@ h1 em, h2 em { font-style: normal; color: var(--c-gold); }
 .harb-pin--cluster path { fill: var(--c-gold); }
 .harb-pin--cluster text { fill: var(--c-navy); }
 .harb-pin.is-closed path { fill: #7d8b96; }
-.harb-pin:hover path, .harb-pin.is-hot path, .harb-pin:focus-visible path { fill: var(--c-red); }
+.harb-pin:hover path, .harb-pin.is-hot path, .harb-pin:focus-visible path { fill: var(--c-gold-dark); }
 .harb-map__tools { position: absolute; right: 12px; top: 12px; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
 .harb-map__btn { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; border: 0; background: #fff; color: var(--c-navy); cursor: pointer; box-shadow: 0 4px 14px -6px rgba(0,0,0,.35); font: inherit; }
 .harb-map__btn:hover { background: var(--c-mist); }
@@ -408,7 +410,7 @@ h1 em, h2 em { font-style: normal; color: var(--c-gold); }
 .harb-prop__actions { grid-area: actions; display: flex; gap: .5rem; justify-content: flex-end; }
 .harb-save--text, .harb-share { position: static; width: auto; height: auto; display: inline-flex; align-items: center; gap: .4rem; padding: .5em .95em; border: 1px solid var(--cw-line); border-radius: 10px; background: #fff; box-shadow: none; color: var(--c-navy); font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; }
 .harb-save--text:hover, .harb-share:hover { transform: none; border-color: var(--c-navy); }
-.harb-save--text.is-on { color: var(--c-red); border-color: #e7c3ba; background: #fdf3f0; }
+.harb-save--text.is-on { color: var(--c-saved); border-color: #e2d2ad; background: #fbf5e6; }
 .harb-share .cw-icon { transform: rotate(-45deg); }
 .harb-keyfacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1rem; margin: 1.4rem 0 0; }
 .harb-keyfacts div { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "i dt" "i dd"; column-gap: .75rem; align-items: center; padding: .9rem 1rem; background: var(--c-mist); border-radius: var(--cw-radius); }
