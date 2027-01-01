@@ -8,6 +8,15 @@ A full WordPress block theme for **Harbourline Realty**, a Kingston estate agenc
 
 Built by Taje Thomas.
 
+## Screenshots
+
+From the live site, January 2027.
+
+| | |
+| --- | --- |
+| ![Home with the property search](docs/screenshots/home.jpg)<br>Home with the property search | ![Listings with filters and the map](docs/screenshots/listings.jpg)<br>Listings with filters and the map |
+| ![Agents page with the check-your-status panel](docs/screenshots/status-check.jpg)<br>Agents page with the check-your-status panel | |
+
 ## Features
 
 - Search with filters for buy or rent, area, type, price, bedrooms and features; search runs on the server, so every result has its own address
