@@ -6,7 +6,7 @@ A full WordPress block theme for **Harbourline Realty**, a Kingston estate agenc
 
 **Live site:** https://harbourline.42web.io
 
-Built by Taje Thomas.
+Designed and Developed by Tajé Pierre André Thomas.
 
 ## Screenshots
 

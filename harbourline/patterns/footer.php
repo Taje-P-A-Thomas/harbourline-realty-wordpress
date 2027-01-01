@@ -110,7 +110,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"cw-concept"} -->
-<p class="cw-concept">Concept website by Tajé Thomas. Harbourline Realty is a fictional agency; listings, prices and details are placeholders.</p>
+<p class="cw-concept">Concept website. Designed and Developed by Tajé Pierre André Thomas. Harbourline Realty is a fictional agency; listings, prices and details are placeholders.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
